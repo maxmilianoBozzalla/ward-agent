@@ -10,5 +10,5 @@ import java.math.BigDecimal;
 @AllArgsConstructor
 @Builder
 public class CpuMetric {
-    private BigDecimal CpuUsage;
+    private BigDecimal cpuUsage;
 }

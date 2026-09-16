@@ -2,5 +2,5 @@ package com.maxi.wardagent.collector;
 
 public interface MetricCollector<T> {
 
-    T collect();
+    T collect() throws InterruptedException;
 }
